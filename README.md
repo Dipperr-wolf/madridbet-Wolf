@@ -1,4 +1,4 @@
-# madridbet-Wolf
+#-Wolf
 import Link from "next/link";
 
 const Stat = ({ label, value }: { label: string; value: string }) => (
